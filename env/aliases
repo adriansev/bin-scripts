@@ -191,3 +191,5 @@ alias ansplay='ansible-playbook '
 
 alias cpp_includes_load='source ${HOME}/bin/cxx_includes_load'
 
+alias testssl='podman run --rm -it ghcr.io/testssl/testssl.sh'
+
